@@ -10,4 +10,8 @@ The Files are made with KiCad 5.0.1
 
 # Software
 
-Arduino IDE is used to programm the ATtiny, and i even used a Arduino as ISP to get the Code onto the AVR.
+Arduino IDE is used to programm the ATtiny, you will need to import the ATtiny with the board managerto get support for it.
+
+To burn it onto the AVR an ISP programmer is needed. That can be done with ArduinoISP https://www.arduino.cc/en/Tutorial/ArduinoISP
+
+![Arduino as ISP to programm the 2d xmas tree](https://raw.githubusercontent.com/designer2k2/2d-xmas-tree/master/img/2d_xmas_tree_programming.jpg)
