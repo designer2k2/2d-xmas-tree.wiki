@@ -1,12 +1,14 @@
 # PCB
 
-The PCB should be 1,6mm thick i order to hide the components inside.  
+The PCB should be 1,6mm thick to hide the components inside.
 
 I had them made here: http://dirtypcbs.com/store/designer/details/20546/6202/2d-christmas-tree-decoration-item
 
 They handle the castellation well, if you order them somewhere else check their rules about this.
 
 The Files are made with KiCad 5.0.1
+
+Most of the PCB is to give it the look of a tree or house, it uses the different color achievable by blending the different layers. Here is a good article on possible colors: https://hackaday.com/2018/06/11/ask-hackaday-what-color-are-your-pcbs/
 
 # Partlist
 
