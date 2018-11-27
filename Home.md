@@ -23,10 +23,47 @@ Most of the PCB is to give it the look of a tree or house, it uses the different
 |SW|1|SW1|SW_SPDT|PCM12SMTR|793-1721|401-2016-1-ND
 |U|1|U1|ATTINY25-20SU|SOIC8|133-1611|ATTINY25-20SU-ND|
 
+# Assembly
+
+## LED
+solder the led oriented with the cathode to the line, like this:
+
+![LED orientation](https://github.com/designer2k2/2d-xmas-tree/raw/master/img/led_orientation.PNG)
+
+## ATtiny
+the ATtiny feet needs to be trimmed very closely to the body that it fits inside the cutout.
+
+![ATtiny soldered with trimmed feet](https://github.com/designer2k2/2d-xmas-tree/raw/master/img/attiny_soldered.JPG)
+
+## Battery
+use very thin wire to create a kind of spider web for the battery, put dont shortcut it!
+
+![Battery wire web](https://github.com/designer2k2/2d-xmas-tree/raw/master/img/batteryweb.jpg)
+
+Then use some tape to secure it in place.
+
+![Battery mounted in place](https://github.com/designer2k2/2d-xmas-tree/raw/master/img/batterymounted.PNG)
+
 # Software
 
+## Arduino IDE
 Arduino IDE is used to programm the ATtiny, you will need to import the ATtiny with the board manager to get support for it.
 
-To burn it onto the AVR an ISP programmer is needed. That can be done with ArduinoISP https://www.arduino.cc/en/Tutorial/ArduinoISP
+## ISP programmer
+To burn it onto the AVR an ISP programmer is needed. 
+
+ISP Pinout:
+
+![ISP Pinout](https://github.com/designer2k2/2d-xmas-tree/raw/master/img/isp_pinout.PNG) ![ISP pinout in PCB](https://github.com/designer2k2/2d-xmas-tree/raw/master/img/isp_inpcb.PNG)
+
+Some Arduinos can be converted to a ISP programmer with ArduinoISP https://www.arduino.cc/en/Tutorial/ArduinoISP
 
 ![Arduino as ISP to programm the 2d xmas tree](https://raw.githubusercontent.com/designer2k2/2d-xmas-tree/master/img/2d_xmas_tree_programming.jpg)
+
+## Fuse settings
+The settings for the ATtiny should be 1Mhz internal clock, when using the Arduino IDE first use the "Burn Bootloader" to set the fuses, then upload the sketch.
+
+## Modify the patterns
+To modify the patterns use the graphic interface: https://designer2k2.github.io/2d-xmas-tree/
+
+![GUI demonstration](https://github.com/designer2k2/2d-xmas-tree/raw/master/img/animation.gif)
