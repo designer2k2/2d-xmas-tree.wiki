@@ -25,6 +25,8 @@ Most of the PCB is to give it the look of a tree or house, it uses the different
 
 # Assembly
 
+The assembly can be seen in this youtube video: https://www.youtube.com/watch?v=K6z7--RqQHQ
+
 ## LED
 solder the led oriented with the cathode to the line, like this:
 
