@@ -10,7 +10,9 @@ The Files are made with KiCad 5.0.1
 
 Most of the PCB is to give it the look of a tree or house, it uses the different color achievable by blending the different layers. Here is a good article on possible colors: https://hackaday.com/2018/06/11/ask-hackaday-what-color-are-your-pcbs/
 
-# Partlist
+# Partlist BOM
+
+an interactive Version from the BOM is here: [Interactive BOM](https://htmlpreview.github.io/?https://github.com/designer2k2/2d-xmas-tree/blob/master/pcb-kicad/ibom.html)
 
 |Reference Type|Quantity|Reference|Value|Footprint|RS|Digikey|
 | --- | --- | --- | --- | --- | --- | --- |
@@ -38,7 +40,7 @@ the ATtiny feet needs to be trimmed very closely to the body that it fits inside
 ![ATtiny soldered with trimmed feet](https://github.com/designer2k2/2d-xmas-tree/raw/master/img/attiny_soldered.JPG)
 
 ## Battery
-use very thin wire to create a kind of spider web for the battery, put dont shortcut it!
+use very thin wire to create a kind of spider web for the battery, but dont shortcut it!
 
 ![Battery wire web](https://github.com/designer2k2/2d-xmas-tree/raw/master/img/batteryweb.jpg)
 
